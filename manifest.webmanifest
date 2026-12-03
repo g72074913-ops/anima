@@ -1,0 +1,1 @@
+{"id":"./anima","name":"Anima","short_name":"Anima","lang":"ru","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#0a0610","theme_color":"#0a0610","icons":[{"src":"anima-icon.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"anima-icon.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
